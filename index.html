@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Akash Sharma | Luxury Motion Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise-layer" aria-hidden="true"></div>
+    <div class="aurora-layer" aria-hidden="true"></div>
+    <div id="scrollProgress" class="scroll-progress" aria-hidden="true"></div>
+    <canvas id="star-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-aura" id="cursorAura" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <nav class="nav container">
+        <a href="#home" class="brand">Akash Sharma</a>
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#journey" class="nav-link">Journey</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="section hero">
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Luxury Student Portfolio</p>
+            <h1>
+              Akash Sharma
+              <span>Building elegant systems with modern web + automation.</span>
+            </h1>
+            <p class="tagline">
+              1st-year CS student • building web apps + automations
+            </p>
+            <p class="hero-text">
+              I design practical products with premium feel, from Instagram DM
+              workflows to full automation pipelines in n8n. My process is
+              simple: build fast, test in real scenarios, and refine details
+              until every interaction feels smooth.
+            </p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary magnetic">View Projects</a>
+              <a href="#contact" class="btn btn-ghost magnetic">Contact</a>
+            </div>
+            <ul class="hero-points">
+              <li>Interaction-first frontend craft</li>
+              <li>Automation-focused backend fundamentals</li>
+              <li>Clean execution with performance in mind</li>
+            </ul>
+          </div>
+
+          <div class="hero-showcase reveal">
+            <article class="showcase-card">
+              <p class="meta">Current Focus</p>
+              <h2>Premium web experiences + practical automation systems.</h2>
+              <div class="stats">
+                <div class="stat">
+                  <span data-count="12">0</span>
+                  <p>Automation Flows</p>
+                </div>
+                <div class="stat">
+                  <span data-count="7">0</span>
+                  <p>Integrated APIs</p>
+                </div>
+                <div class="stat">
+                  <span data-count="4">0</span>
+                  <p>Portfolio Projects</p>
+                </div>
+              </div>
+            </article>
+            <div class="floating-chip chip-one" data-depth="0.06">Instagram API</div>
+            <div class="floating-chip chip-two" data-depth="0.1">n8n Workflows</div>
+            <div class="floating-chip chip-three" data-depth="0.08">Express + MongoDB</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="ticker-wrap" aria-label="Skills ticker">
+        <div class="ticker-track">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Express</span>
+          <span>MongoDB</span><span>n8n Automation</span><span>Instagram Graph API</span>
+          <span>REST APIs</span><span>Node.js</span><span>Frontend Motion</span>
+          <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Express</span>
+          <span>MongoDB</span><span>n8n Automation</span><span>Instagram Graph API</span>
+          <span>REST APIs</span><span>Node.js</span><span>Frontend Motion</span>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">About</p>
+            <h2>Learning by shipping real products</h2>
+          </div>
+          <article class="glass-card about-card reveal tilt-card">
+            <p>
+              I am a first-year CS student who enjoys turning ideas into useful
+              software. My strongest interest is building practical systems that
+              automate repetitive work and improve daily flow.
+            </p>
+            <p>
+              I have hands-on integration experience with Instagram automation,
+              webhook event handling, and API-based DM workflows.
+            </p>
+            <p>
+              I also build n8n pipelines for routing data and triggering actions
+              across services, with a focus on clean logic and reliability.
+            </p>
+            <p>
+              Every project is part of my learning system: build, debug, refine,
+              and ship a stronger second version.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">Capabilities</p>
+            <h2>Technical stack with practical execution</h2>
+          </div>
+          <div class="skills-grid">
+            <article class="glass-card skill-card reveal tilt-card">
+              <h3>Frontend</h3>
+              <p>
+                Responsive UI engineering with semantic HTML, modern CSS, and
+                JavaScript interaction logic.
+              </p>
+              <div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            </article>
+
+            <article class="glass-card skill-card reveal tilt-card">
+              <h3>Backend Fundamentals</h3>
+              <p>
+                Solid basics in Node.js and Express including routing patterns,
+                middleware flow, and service structure.
+              </p>
+              <div class="chips"><span>Node.js</span><span>Express</span><span>REST APIs</span></div>
+            </article>
+
+            <article class="glass-card skill-card reveal tilt-card">
+              <h3>Databases</h3>
+              <p>
+                MongoDB integration through Express with CRUD operations and
+                lightweight data modeling for student-scale apps.
+              </p>
+              <div class="chips"><span>MongoDB</span><span>CRUD</span></div>
+            </article>
+
+            <article class="glass-card skill-card reveal tilt-card">
+              <h3>Integrations</h3>
+              <p>
+                API connectivity with Axios and Instagram Graph API including
+                webhook event capture and DM automation behavior.
+              </p>
+              <div class="chips"><span>Axios</span><span>Instagram Graph API</span><span>Webhooks</span></div>
+            </article>
+
+            <article class="glass-card skill-card reveal tilt-card">
+              <h3>Automation</h3>
+              <p>
+                n8n workflow design for data routing, conditional branching, and
+                automated action orchestration.
+              </p>
+              <div class="chips"><span>n8n</span><span>Routing</span><span>Triggers</span></div>
+            </article>
+
+            <article class="glass-card skill-card reveal tilt-card">
+              <h3>Problem Solving</h3>
+              <p>
+                DSA practice using Java and Python with focus on algorithmic
+                clarity, speed, and consistency.
+              </p>
+              <div class="chips"><span>Java</span><span>Python</span><span>DSA</span></div>
+            </article>
+
+            <article class="glass-card skill-card reveal tilt-card">
+              <h3>Currently Exploring</h3>
+              <p>
+                Next.js for production-grade full-stack apps with routing, API
+                routes, and deploy-ready architecture.
+              </p>
+              <div class="chips"><span>Next.js</span><span>API Routes</span><span>Full-Stack</span></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">Featured Work</p>
+            <h2>Projects with room to scale</h2>
+          </div>
+          <div class="projects-grid">
+            <article class="glass-card project-card reveal tilt-card">
+              <h3>Instagram DM Automation</h3>
+              <p>
+                Webhook-driven Express service that receives message events and
+                responds with automated DM flows.
+              </p>
+              <div class="chips">
+                <span>Express</span><span>Axios</span><span>Instagram Graph API</span><span>Webhook</span>
+              </div>
+              <div class="project-actions">
+                <a href="#" class="btn btn-small btn-primary magnetic">GitHub</a>
+              </div>
+            </article>
+
+            <article class="glass-card project-card reveal tilt-card">
+              <h3>Workflows</h3>
+              <p>
+                Collection of practical automation workflows for webhooks, data
+                routing, and operational task execution.
+              </p>
+              <div class="chips"><span>n8n</span><span>Webhooks</span><span>Automation</span></div>
+              <div class="project-actions">
+                <a href="https://github.com/akash3sharma/workflows" class="btn btn-small btn-primary magnetic" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </div>
+            </article>
+
+            <article class="glass-card project-card reveal tilt-card">
+              <h3>Ask My Notes</h3>
+              <p>
+                Smart notes project focused on faster learning and cleaner
+                retrieval through a developer-friendly interface.
+              </p>
+              <div class="chips"><span>JavaScript</span><span>HTML</span><span>CSS</span></div>
+              <div class="project-actions">
+                <a href="https://github.com/akash3sharma/AskMyNote-Code-Blooded" class="btn btn-small btn-primary magnetic" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </div>
+            </article>
+
+            <article class="glass-card project-card reveal tilt-card">
+              <h3>Arbitrage Market Checker Bot</h3>
+              <p>
+                Crypto arbitrage checker bot that tracks market spreads and
+                highlights profitable differences across exchanges.
+              </p>
+              <div class="chips"><span>Python</span><span>Bot</span><span>Arbitrage</span></div>
+              <div class="project-actions">
+                <a href="https://github.com/Jainabhi90/Arbitrage" class="btn btn-small btn-primary magnetic" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="journey" class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">Journey</p>
+            <h2>Experience and growth timeline</h2>
+          </div>
+          <div class="timeline">
+            <article class="timeline-item glass-card reveal">
+              <h3>CS Foundations</h3>
+              <p class="time-note">Year 1 • Semester 1</p>
+              <p>
+                Built strong fundamentals in programming and web development,
+                then applied concepts immediately in mini products.
+              </p>
+            </article>
+            <article class="timeline-item glass-card reveal">
+              <h3>Automation Projects</h3>
+              <p class="time-note">Year 1 • Semester 1 to 2</p>
+              <p>
+                Developed webhook-driven workflows in n8n for practical
+                automation and event-based logic.
+              </p>
+            </article>
+            <article class="timeline-item glass-card reveal">
+              <h3>Backend Expansion</h3>
+              <p class="time-note">Current</p>
+              <p>
+                Improving Express, API integration, and service design while
+                optimizing for reliability and clean architecture.
+              </p>
+            </article>
+            <article class="timeline-item glass-card reveal">
+              <h3>Next Milestone</h3>
+              <p class="time-note">In Progress</p>
+              <p>
+                Moving into polished full-stack products with Next.js and
+                deployment-ready workflows.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">Contact</p>
+            <h2>Let’s build something meaningful</h2>
+          </div>
+          <div class="contact-layout">
+            <article class="glass-card contact-card reveal tilt-card">
+              <h3>Direct Links</h3>
+              <p>
+                Open to collaborations, internships, and project discussions.
+              </p>
+              <ul class="contact-links">
+                <li>Email: <a href="mailto:akashufine@gmail.com">akashufine@gmail.com</a></li>
+                <li>LinkedIn: <a href="#" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a></li>
+                <li>GitHub: <a href="https://github.com/akash3sharma" target="_blank" rel="noopener noreferrer">github.com/akash3sharma</a></li>
+              </ul>
+            </article>
+
+            <article class="glass-card form-card reveal tilt-card">
+              <h3>Quick Message</h3>
+              <form id="contactForm">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" placeholder="Your name" required />
+
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" placeholder="you@example.com" required />
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+
+                <button type="submit" class="btn btn-primary magnetic">Send Message</button>
+              </form>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Designed and built by Akash Sharma • Crafted with HTML, CSS, and JavaScript.</p>
+    </footer>
+
+    <button id="scrollTopBtn" class="scroll-top" aria-label="Scroll to top">↑</button>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
